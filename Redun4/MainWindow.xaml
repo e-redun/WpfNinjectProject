@@ -8,9 +8,12 @@
         Title="MainWindow"
         Height="250" Width="300"
         >
+    
+    <!--<Window.DataContext>
+        <local:App/>
+    </Window.DataContext>-->
+    
     <Grid>
-        <TextBlock Text="Binding }"
-                   Background="LightBlue"
-                   />
+        <!--<ContentControl Content="{Binding CurrentView}" />-->
     </Grid>
 </Window>
