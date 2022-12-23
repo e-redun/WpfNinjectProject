@@ -13,9 +13,14 @@ namespace Redun4
     /// </summary>
     public partial class App : Application
     {
-        //MainWindow = new MainWindow();
-        //MainWindow.DataContext = appVM;
-        //MainWindow.Show();
+        private void Application_Startup(object sender, StartupEventArgs e)
+        {
+            MainWindow = new MainWindow();
 
+            AppViewModel appVM = new AppViewModel();
+
+            MainWindow.DataContext = appVM;
+            MainWindow.Show();
+        }
     }
 }
