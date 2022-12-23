@@ -9,9 +9,9 @@
         Height="250" Width="300"
         >
     
-    <!--<Window.DataContext>
-        <local:App/>
-    </Window.DataContext>-->
+    <Window.DataContext>
+        <local:/>
+    </Window.DataContext>
     
     <Grid>
         <!--<ContentControl Content="{Binding CurrentView}" />-->
