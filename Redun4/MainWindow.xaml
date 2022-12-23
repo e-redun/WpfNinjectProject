@@ -8,10 +8,11 @@
         Title="MainWindow"
         Height="250" Width="300"
         >
-    
-    <!--<Window.DataContext>
-        <local:AppViewModel/>
-    </Window.DataContext>-->
+    <Window.Resources>
+        <DataTemplate DataType="{x:Type local:MyViewModel}">
+            <local:MyView/>
+        </DataTemplate>
+    </Window.Resources>
     
     <Grid>
         <ContentControl Content="{Binding CurrentView}" />
