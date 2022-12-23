@@ -11,6 +11,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfInjection", "WpfInjectio
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Redun2", "Redun\Redun2.csproj", "{33984E48-2A0F-418D-806D-9643D877971E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Redun3", "Redun3\Redun3.csproj", "{AC1C0E6C-1F2F-4ADD-AF9A-9ED86A139B42}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Redun4", "Redun4\Redun4.csproj", "{3AD48844-3FDF-4EE5-B5EB-E8359B03BC37}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +37,14 @@ Global
 		{33984E48-2A0F-418D-806D-9643D877971E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{33984E48-2A0F-418D-806D-9643D877971E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{33984E48-2A0F-418D-806D-9643D877971E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC1C0E6C-1F2F-4ADD-AF9A-9ED86A139B42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC1C0E6C-1F2F-4ADD-AF9A-9ED86A139B42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC1C0E6C-1F2F-4ADD-AF9A-9ED86A139B42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC1C0E6C-1F2F-4ADD-AF9A-9ED86A139B42}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AD48844-3FDF-4EE5-B5EB-E8359B03BC37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AD48844-3FDF-4EE5-B5EB-E8359B03BC37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AD48844-3FDF-4EE5-B5EB-E8359B03BC37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AD48844-3FDF-4EE5-B5EB-E8359B03BC37}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
