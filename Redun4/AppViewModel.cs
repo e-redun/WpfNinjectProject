@@ -4,10 +4,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
+
 namespace Redun4
 {
-    public class AppViewModel : ObservableObject
-    {
+	public class AppViewModel : ObservableObject
+	{
 		private object _CurrentView;
 
 		public object CurrentView
@@ -15,7 +16,7 @@ namespace Redun4
 			get { return _CurrentView; }
 			set { OnPropertyChanged(ref _CurrentView, value); }
 		}
-		
+
 
 		private MyViewModel _MyVM;
 
@@ -25,7 +26,7 @@ namespace Redun4
 			set { OnPropertyChanged(ref _MyVM, value); }
 		}
 
-		public AppViewModel(MainWindow mainWindow)
+		public AppViewModel()
 		{
 			MyViewModel myView = new MyViewModel();
 
