@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
+using System.Windows;
 
 namespace Redun4
 {
@@ -26,9 +26,14 @@ namespace Redun4
 			set { OnPropertyChanged(ref _MyVM, value); }
 		}
 
-		public AppViewModel()
+		Window MainWindow;
+
+		public AppViewModel(Application application, Window mainWindow)
 		{
-			MyViewModel myView = new MyViewModel();
+
+			MainWindow = mainWindow;
+
+			MyViewModel myView = new MyViewModel(application, mainWindow);
 
 			CurrentView = myView;
 		}

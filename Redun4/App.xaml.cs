@@ -17,7 +17,7 @@ namespace Redun4
         {
             MainWindow = new MainWindow();
 
-            AppViewModel appVM = new AppViewModel();
+            AppViewModel appVM = new AppViewModel(this, MainWindow);
 
             MainWindow.DataContext = appVM;
             MainWindow.Show();

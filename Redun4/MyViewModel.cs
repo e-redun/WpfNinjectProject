@@ -10,9 +10,11 @@ namespace Redun4
     public class MyViewModel
     {
 
-        public MyViewModel()
+        public MyViewModel(Application application, Window mainWindow)
         {
-            MessageBox.Show("MyViewModel() call");
+
+
+            MessageBox.Show(application.MainWindow.ToString());
         }
     }
 }
